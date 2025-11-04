@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Local NFT Demo</title>
+  <!-- Use UMD v5 to avoid ESM 'export' errors -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+  <style>
+    body { background:#0c1020; color:white; font-family:sans-serif; text-align:center; }
+    button { margin:10px; padding:10px 20px; font-size:16px; cursor:pointer; }
+    input { padding:8px; width:250px; }
+  </style>
+</head>
+<body>
+  <h1>🎨 Local NFT Demo</h1>
+  <button id="connect">Connect Wallet</button><br>
+
+  <h3>Mint NFT</h3>
+  <input id="mintURI" placeholder="ipfs://..." />
+  <button id="mintBtn">Mint</button>
+
+  <h3>Transfer NFT</h3>
+  <input id="tokenId" placeholder="Token ID" />
+  <input id="toAddress" placeholder="Recipient address" />
+  <button id="transferBtn">Transfer</button>
+
+  <p id="status"></p>
+
+  <!-- Load app as classic script (no type="module") -->
+  <script src="./app.js"></script>
+</body>
+</html>

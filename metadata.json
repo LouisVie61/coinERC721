@@ -1,0 +1,9 @@
+{
+  "name": "Louis NFT #1",
+  "description": "My first NFT minted on local Hardhat network",
+  "image": "https://ivory-decisive-vulture-887.mypinata.cloud/ipfs/bafkreif5ktc4ak6vgoehs2lw6ujyc6r2knmwuummsqklcsn3b77h5wtdyu",
+  "attributes": [
+    { "trait_type": "Background", "value": "Dark" },
+    { "trait_type": "Edition", "value": "1/1" }
+  ]
+}
